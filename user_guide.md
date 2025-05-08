@@ -1,16 +1,23 @@
 # Oppsett og tilrettelegging av QGIS for NiN naturtypekartlegging
 
 ## Innholdsfortegnelse
+- [Oppsett og tilrettelegging](#oppsett-og-tilrettelegging)
+  - [Installer Plugin](#installer-plugin)
+  - [Opprett prosjekt](#opprett-prosjekt)
+  - [Tilpass prosjekt](#tilpass-prosjekt)
+  - [Eksportere prosjekt til QField](#eksportere-prosjekt-til-qfield)
+- [Kartlegging](#kartlegging)
+- [Feilsøking](#feilsøking)
 
 ## Oppsett og tilrettelegging
 
-# Installer Plugin
+### Installer Plugin
 
-# Opprett prosjekt
+### Opprett prosjekt
 
-# Tilpass prosjekt
+### Tilpass prosjekt
 
-# Eksportere prosjekt til QField
+### Eksportere prosjekt til QField
 
 ## Kartlegging
 
