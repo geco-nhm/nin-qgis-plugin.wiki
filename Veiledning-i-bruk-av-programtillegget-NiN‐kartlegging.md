@@ -1,1 +1,1 @@
-## [Åpne veilederen](https://geco-nhm.github.io/nin-qgis-plugin/)
+## [Åpne veilederen i HTML (bedre versjon)](https://geco-nhm.github.io/nin-qgis-plugin/)
